@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+    <source src="audio/music.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<script>
+    window.addEventListener('load', () => {
+        const audio = document.getElementById('bg-music');
+        audio.play().catch(() => {
+            console.log("Autoplay blocked. Click anywhere to start the music.");
+        });
+
+        // Play music on first click if autoplay is blocked
+        document.body.addEventListener('click', () => {
+            if (audio.paused) audio.play();
+        }, { once: true });
+    });
+</script>
+
+
+
+
+    
+
+    <!-- Text content on top of video -->
+    <div class="content">
+        <h1>Who am I?</h1>
+        <p>
+            NEHEHEHEHE IM RUDRA<br>
+            I BROKE OUT OF THE SCP LABS AND CAME HERE TO TROLL YOU<br>
+            THOU SHALL NEVER FORGET<br>
+            NEVER FORGET THIS DAY THAT I RUDRA TROLLED YOU NEHEHEHEHEH
+        </p>
+    </div>
+
+</body>
+</html>

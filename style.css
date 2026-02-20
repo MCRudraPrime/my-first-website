@@ -1,0 +1,23 @@
+/* Body background and text styling */
+body {
+    background-image: url("img/Papyrus_battle.webp"); /* Point to your image */
+    background-size: contain;       
+    background-repeat: no-repeat; /* Avoid repeating the image */
+    background-position: center;
+    height: 100vh;  /* Center the image */
+    margin: 0;                    /* Remove default spacing */
+    color: white;                 /* Make text white so it’s readable */
+    font-family: papyrus, sans-serif; /* Use a fun font */
+}
+
+/* Dark overlay to make text easier to read */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Semi-transparent black */
+    z-index: -1;
+}
